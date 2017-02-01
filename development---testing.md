@@ -19,13 +19,13 @@
 11. Will get properly attested
 12. Basic stuff (compose/read/attest) will also work with read permission disabled
 
-*** Meta ***
+***Meta***
 
 1. Browser button -> compose works from gmail or elsewhere
 2. From gmail takes to correct email
 3. Help/feedback button works
 
-*** Can compose message ***
+***Can compose message***
 
 1. to someone on CryptUP that I don't have in contacts
 2. gmail contacts work & load
@@ -37,21 +37,21 @@
 8. PK button lights up when composing to someone without CU & don't have it on PKS
 9, PK button works with clicking
 
-*** Read ***
+***Read***
 
 1. All emails labeled "comppatibility" can be opened correctly
 2. All email sent above can be open, their attachments downloaded
 3. Emails sent to non-pgp - link works
 4. Emails sent to non-pgp with attachments - link works and attachment can be downloaded
 
-*** CryptUP Account ***
+***CryptUP Account***
 
 1. Sending attachments to non pgp will trigger subscribe message
 2. Can subscribe
 3. Can immediately go back and send that message as is
 4. If email not received, can finish process by opening received email
 
-*** Drafts ***
+***Drafts***
 
 1. Drafts get periodically saved in new message
 2. Drafts get periodically saved in reply message
@@ -60,7 +60,7 @@
 5. Reply message draft automatically opens
 6. New message draft contains correct subject and recipients
 
-*** Reply ***
+***Reply***
 
 1. Reply box shows as needed
 2. Can switch to secure reply box when not there
@@ -68,16 +68,16 @@
 4. Reply box shows when conversation view is off
 5. Reply box shows all recipients
 
-*** Forward ***
+***Forward***
 
 1. Forward button will include previous message decrypted
 
-*** Settings ***
+***Settings***
 
 1. Can send help message (from help link as well as feedback button)
 2. Can switch accounts
 3. New email/compose works
-4. *** New email will produce sign up field if attaching to non-pgp ***
+4. ***New email will produce sign up field if attaching to non-pgp***
 5. Verify will work
 6. Security / change passphrase will change it and offer backup
 5. Verify will work after changing
