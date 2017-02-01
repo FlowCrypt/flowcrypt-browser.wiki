@@ -16,6 +16,8 @@
 8. Even if not using gmail link, address will show on setup screen
 9. Browser button -> settings will show correct email if in gmail
 10. Browser button -> settings will work outside of gmail
+11. Will get properly attested
+12. Basic stuff (compose/read/attest) will also work with read permission disabled
 
 *** Meta ***
 
@@ -72,3 +74,20 @@
 
 *** Settings ***
 
+1. Can send help message (from help link as well as feedback button)
+2. Can switch accounts
+3. New email/compose works
+4. *** New email will produce sign up field if attaching to non-pgp ***
+5. Verify will work
+6. Security / change passphrase will change it and offer backup
+5. Verify will work after changing
+6. Require a pass phrase will cause just that, immediately. (try open plain message, open attachment, restart browser, try attachment first)
+7. Backup -> gmail (if none) and backup -> download will work
+8. show pubkey (from big button as well as key email address link)
+9. Contacts -> show
+10. Contacts -> delete
+11. Contacts -> edit
+12. Servers -> loads
+13. Servers -> fail -> attest
+14. Servers -> fail (attested) -> reattest
+15. Settings show proper message after deleted prv
