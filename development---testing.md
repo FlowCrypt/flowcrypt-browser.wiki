@@ -1,6 +1,6 @@
 ***Installation***
 
-1. [ ] Will show a splash screen
+1. - [ ] Will show a splash screen
 2. Uninstall url correct + page works + can give feedback
 3. Scripts injected automatically
 
