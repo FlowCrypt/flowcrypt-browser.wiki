@@ -1,1 +1,1 @@
-Welcome to the cryptup-chrome wiki!
+[[FlowCrypt Browser extension: List of known limitations]]
