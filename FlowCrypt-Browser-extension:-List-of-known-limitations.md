@@ -13,3 +13,5 @@ Below is a list of known technical limitations that we plan to address in the ne
 6) **Previous message not quoted** when replying - planned fix, no set date
 
 7) **Gmail tab has to be reloaded after Firefox extension update**. This is not affecting Chrome users. It's due to the way Firefox handles extension updates.
+
+8) **Does not support ECC keys** planned **February or March 2018**
