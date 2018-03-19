@@ -9,10 +9,10 @@ checked items are included in automated tests
 ***Setup***
 
 - [ ] Can recognize/find previous pubkey. Will offer correct setup screen
-- [-] Simple new key
-- [-] Advanced new key
+- [ ] *** Simple new key
+- [ ] *** Advanced new key
 - [x] Advanced enter key - broken/fixable
-- [-] Advanced enter key
+- [ ] *** Advanced enter key
 - [x] setup from backup - will find backup
 - [x] setup from backup - will fail on wrong pass phrase
 - [ ] Will recognize email aliases
