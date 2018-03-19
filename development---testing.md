@@ -4,17 +4,17 @@ checked items are included in automated tests
 
 - [ ] Will show a splash screen
 - [ ] Uninstall url correct + page works + can give feedback
-- [ ] Scripts injected automatically
+- [x] Scripts injected automatically
 
 ***Setup***
 
 - [ ] Can recognize/find previous pubkey. Will offer correct setup screen
-- [x] Simple new key
-- [x] Advanced new key
-- [x] Adnanced enter key
+- [-] Simple new key
+- [-] Advanced new key
+- [x] Advanced enter key - broken/fixable
+- [-] Advanced enter key
 - [x] setup from backup - will find backup
 - [x] setup from backup - will fail on wrong pass phrase
-- [ ] Setup from backup
 - [ ] Will recognize email aliases
 - [ ] Gmail link will work
 - [ ] Even if not using gmail link, address will show on setup screen
@@ -32,11 +32,11 @@ checked items are included in automated tests
 
 ***Can compose message***
 
-- [ ] to someone on CryptUP that I don't have in contacts
+- [x] to someone on FlowCrypt that I don't have in contacts
 - [ ] gmail contacts work & load
-- [ ] to someone on CryptUP that I have in contacts
+- [x] to someone on FlowCrypt that I have in contacts
 - [ ] to someone with PGP that I enter their pubkey manually
-- [ ] to someone without PGP + password
+- [x] to someone without PGP + password
 - [ ] to someone with PGP + attachment
 - [ ] to someone without PGP + attachment
 - [ ] PK button lights up when composing to someone without CU & don't have it on PKS
@@ -44,12 +44,13 @@ checked items are included in automated tests
 
 ***Read***
 
-- [ ] All emails labeled "comppatibility" can be opened correctly
-- [ ] All email sent above can be open, their attachments downloaded
+- [x] Go through compatibility email tests - can open / read
+- [ ] Downloading attachments - standard (small + large)
+- [ ] Downloading attachments - pgp/mime (small + large)
+- [ ] Downloading attachments - password encrypted (small + large)
 - [ ] Emails sent to non-pgp - link works
-- [ ] Emails sent to non-pgp with attachments - link works and attachment can be downloaded
 
-***CryptUP Account***
+***FlowCrypt Account***
 
 - [ ] Sending attachments to non pgp will trigger subscribe message
 - [ ] Can subscribe
@@ -79,6 +80,7 @@ checked items are included in automated tests
 
 ***Settings***
 
+- [x] Settings -> add account will work
 - [ ] Can send help message (from help link as well as feedback button)
 - [ ] Can switch accounts
 - [ ] New email/compose works
