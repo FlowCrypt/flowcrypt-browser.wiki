@@ -8,7 +8,7 @@ checked items are included in automated tests
 
 ***Setup***
 
-- [ ] Can recognize/find previous pubkey. Will offer correct setup screen
+- [x] Can recognize/find previous pubkey. Will offer correct setup screen
 - [ ] *** Simple new key
 - [ ] *** Advanced new key
 - [x] Advanced enter key - broken/fixable
