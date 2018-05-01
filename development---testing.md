@@ -3,7 +3,7 @@ checked items are included in automated tests
 ***Installation***
 
 - [x] Will show a splash screen
-- [ ] Uninstall url correct + page works + can give feedback
+- [ ] (later) Uninstall url correct + page works + can give feedback
 - [x] Scripts injected automatically
 
 ***Setup***
@@ -19,18 +19,18 @@ checked items are included in automated tests
 - [x] setup from backup - will offer to recover more backups if present
 - [ ] Will recognize email aliases
 - [ ] Gmail link will work
-- [ ] Even if not using gmail link, address will show on setup screen
-- [ ] Browser button -> settings will show correct email if in gmail
-- [ ] Browser button -> settings will work outside of gmail
-- [ ] Will get properly attested
-- [ ] Basic stuff (compose/read/attest) will also work with read permission disabled
+- [ ] (later) Even if not using gmail link, address will show on setup screen
+- [ ] (later) Browser button -> settings will show correct email if in gmail
+- [ ] (later) Browser button -> settings will work outside of gmail
+- [ ] (later) Will get properly attested
+- [ ] (later) Basic stuff (compose/read/attest) will also work with read permission disabled
 - [x] reset account works
 
 ***Meta***
 
-- [ ] Browser button -> compose works from gmail or elsewhere
-- [ ] From gmail takes to correct email
-- [ ] Help/feedback button works
+- [ ] (later) Browser button -> compose works from gmail or elsewhere
+- [ ] (later) Browser button -> settings (From gmail) takes to correct email
+- [ ] Help/feedback button works in settings
 
 ***Can compose message***
 
@@ -43,6 +43,7 @@ checked items are included in automated tests
 - [ ] to someone without PGP + attachment
 - [ ] PK button lights up when composing to someone without CU & don't have it on PKS
 - [ ] PK button works with clicking
+- [ ] Help/feedback button works in compose
 
 ***Read***
 
@@ -61,24 +62,26 @@ checked items are included in automated tests
 
 ***Drafts***
 
-- [ ] Drafts get periodically saved in new message
-- [ ] Drafts get periodically saved in reply message
-- [ ] New message draft is openable
-- [ ] Reply message draft will show in the conversation
-- [ ] Reply message draft automatically opens
-- [ ] New message draft contains correct subject and recipients
+- [ ] (later) Drafts get periodically saved in new message
+- [ ] (later) Drafts get periodically saved in reply message
+- [ ] (later) New message draft is openable
+- [ ] (later) Reply message draft will show in the conversation
+- [ ] (later) Reply message draft automatically opens
+- [ ] (later) New message draft contains correct subject and recipients
 
 ***Reply***
 
-- [ ] Reply box shows as needed
+- [ ] Reply box shows below pgp message
+- [ ] Reply box does not show below pgp standard message
 - [ ] Can switch to secure reply box when not there
 - [ ] Reply box shows in split view
 - [ ] Reply box shows when conversation view is off
 - [ ] Reply box shows all recipients
+- [ ] (later) Reply box shows on new design
 
 ***Forward***
 
-- [ ] Forward button will include previous message decrypted
+- [ ] (later) Forward button will include previous message decrypted
 
 ***Settings***
 
