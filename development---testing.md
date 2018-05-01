@@ -14,7 +14,9 @@ checked items are included in automated tests
 - [x] Advanced enter key - broken/fixable
 - [x] Advanced enter key
 - [x] setup from backup - will find backup
-- [ ] setup from backup - will fail on wrong pass phrase
+- [x] setup from backup - will fail on wrong pass phrase
+- [x] setup from backup - will work with correct pass phrase
+- [x] setup from backup - will offer to recover more backups if present
 - [ ] Will recognize email aliases
 - [ ] Gmail link will work
 - [ ] Even if not using gmail link, address will show on setup screen
