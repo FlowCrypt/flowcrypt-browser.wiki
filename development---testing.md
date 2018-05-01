@@ -10,11 +10,11 @@ checked items are included in automated tests
 
 - [x] Can recognize/find previous pubkey. Will offer correct setup screen
 - [ ] *** Simple new key
-- [ ] *** Advanced new key
+- [ ] *** Advanced new key - download backup issue #1074
 - [x] Advanced enter key - broken/fixable
-- [ ] *** Advanced enter key - download backup issue #1074
+- [x] Advanced enter key
 - [x] setup from backup - will find backup
-- [x] setup from backup - will fail on wrong pass phrase
+- [ ] setup from backup - will fail on wrong pass phrase
 - [ ] Will recognize email aliases
 - [ ] Gmail link will work
 - [ ] Even if not using gmail link, address will show on setup screen
