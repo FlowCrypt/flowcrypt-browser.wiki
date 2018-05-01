@@ -2,7 +2,7 @@ checked items are included in automated tests
 
 ***Installation***
 
-- [ ] Will show a splash screen
+- [x] Will show a splash screen
 - [ ] Uninstall url correct + page works + can give feedback
 - [x] Scripts injected automatically
 
