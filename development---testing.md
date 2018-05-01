@@ -9,8 +9,9 @@ checked items are included in automated tests
 ***Setup***
 
 - [x] Can recognize/find previous pubkey. Will offer correct setup screen
-- [ ] *** Simple new key
-- [ ] *** Advanced new key - download backup issue #1074
+- [ ] (later) Simple new key
+- [ ] Advanced new key - skip backup
+- [ ] Advanced new key - download backup issue #1074
 - [x] Advanced enter key - broken/fixable
 - [x] Advanced enter key
 - [x] setup from backup - will find backup
