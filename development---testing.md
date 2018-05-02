@@ -19,7 +19,9 @@ checked items are included in automated tests
 - [x] setup from backup - will work with correct pass phrase
 - [x] setup from backup - will offer to recover more backups if present
 - [ ] Will recognize email aliases
-- [ ] Gmail link will work
+- [ ] Gmail setup notification - remind me later - will show again
+- [ ] Gmail setup notification - dismiss - will not show again
+- [ ] Gmail setup notification - link will work
 - [ ] (later) Even if not using gmail link, address will show on setup screen
 - [ ] (later) Browser button -> settings will show correct email if in gmail
 - [ ] (later) Browser button -> settings will work outside of gmail
