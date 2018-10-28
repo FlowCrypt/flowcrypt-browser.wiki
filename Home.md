@@ -8,4 +8,6 @@ General info:
 
 Development info
 
-[[development - testing]] [[branching]]
+[[development - testing]]
+
+[[branching]]
