@@ -5,4 +5,5 @@ git checkout master
 git branch -D stable
 git branch stable HASH
 git push origin stable
+# git push origin stable --force
 ```
