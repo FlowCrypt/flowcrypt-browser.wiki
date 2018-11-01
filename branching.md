@@ -2,7 +2,7 @@ Remove stable branch and choose a new commit from master as a basis for stable b
 ```
 cd ~/git/flowcrypt-browser
 git checkout master
-git branch -d stable
+git branch -D stable
 git branch stable HASH
 git push origin stable
 ```
