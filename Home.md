@@ -8,6 +8,8 @@ General info:
 
 Development info
 
+[[FlowCrypt TypeScript Style Guide]]
+
 [[development - testing]]
 
 [[branching]]
