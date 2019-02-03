@@ -1,4 +1,10 @@
-General info:
+**Developers**
+
+[[FlowCrypt TypeScript Style Guide]]
+
+[[FlowCrypt Project Structure and Overview]]
+
+**Users**
 
 [[FlowCrypt Browser extension: List of known limitations]]
 
@@ -6,9 +12,7 @@ General info:
 
 [[FlowCrypt Browser extension: Troubleshooting]]
 
-Development info
-
-[[FlowCrypt TypeScript Style Guide]]
+**My own internal notes**
 
 [[development - testing]]
 
