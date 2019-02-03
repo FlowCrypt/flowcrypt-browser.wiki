@@ -1,5 +1,7 @@
 These notes are extracted from an email, so they lack some context. Still, they may be useful to first-time contributors, and should probably be a required reading if you are looking to contribute.
 
+Also see [[FlowCrypt TypeScript Style Guide]]
+
 ## Entrypoint, where to start
 
 There's no entry point. Or rather, there are 50 entry points, depending what you're looking at.
