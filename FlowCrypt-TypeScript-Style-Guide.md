@@ -31,16 +31,36 @@ const obj = { bar: 1, baz: 2 };
 + }
 ```
 
- We always prefer to **destructure awaited object using ES6 syntax** over using brackets.
+**We use `async` and `await`**. We do not use promises except when necessary. We do not use callbacks except when absolutely necessary. If a legacy 3rd party library works with callbacks, we create a promisified convenience method that we can `await`, such as 
+```js
+bark = (v) => new Promise((reject, resolve) => lib.bark(v, (err, res) => err ? reject(err) : resolve(res)));
+```
+We **put ifs in brackets**. Inline `? :` ifs are also encouraged.
+```diff
+- if (true)
+-   doSomething();
+- else
+-   soemthingElse();
++ if (true) {
++   doSomething();
++ } else { // both brackets on the same line
++   soemthingElse();
++ }
+
+// encouraged if it increases brevity
++ doSomething(condition ? someValue : otherValue)
+
+// never ever do this, regardless how you format it. It's hard to read.
+- doSomething(condition ? someValue : (otherConditioncondition ? otherValue : yetAnotherValue));
+```
+
+
+We always prefer to **destructure awaited object using ES6 syntax** over using brackets.
 ```diff
 - const key = (await readArmoredKey(armored)).keys[0];
 + const { keys: [key] } = await readArmoredKey(armored);
 ```
 
-**We use `async` and `await`**. We do not use promises except when necessary. We do not use callbacks except when absolutely necessary. If a legacy 3rd party library works with callbacks, we create a promisified convenience method that we can `await`, such as 
-```js
-bark = (v) => new Promise((reject, resolve) => lib.bark(v, (err, res) => err ? reject(err) : resolve(res)));
-```
 
 
 ## Error handling
