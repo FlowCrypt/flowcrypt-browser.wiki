@@ -54,13 +54,20 @@ We **put ifs in brackets**. Inline `? :` ifs are also encouraged.
 - doSomething(condition ? someValue : (otherConditioncondition ? otherValue : yetAnotherValue));
 ```
 
-
 We always prefer to **destructure awaited object using ES6 syntax** over using brackets.
 ```diff
 - const key = (await readArmoredKey(armored)).keys[0];
 + const { keys: [key] } = await readArmoredKey(armored);
 ```
 
+Short object literals (2-3 items) should be kept on a single line.
+```diff
+- doSomething({
+-   foo: 4,
+-   bar: 5,
+- });
++ doSomething({ foo: 4, bar: 5 });
+```
 
 
 ## Error handling
