@@ -4,7 +4,7 @@ Also see [[FlowCrypt Project Structure and Overview]]
 
 ## Preferred Syntax and TS patterns
 
-We **do not use functions for looping**. In particular, we never ever use `.each` nor `$.each()` because it's hard to `return` from inside `.each`. Since `.each` can't be used in all cases, and consistency matters, we never use `.each`.
+We **do not use functions for looping**. In particular, we never ever use `.each` nor `$.each()` because it's hard to `return` from inside `.each`. Since `.each` can't be used in all cases, and consistency matters, we never use `.each`. (It also messes up stack traces unnecessarily)
 
 ```diff
 const arr = ['a', 'b', 'c'];
