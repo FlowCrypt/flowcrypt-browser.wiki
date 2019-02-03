@@ -47,7 +47,7 @@ We **put ifs in brackets**. Inline `? :` ifs are also encouraged.
 +   soemthingElse();
 + }
 
-// encouraged if it increases brevity
+// inline ? : expressions are engouraged if it increases brevity and stays readable
 + doSomething(condition ? someValue : otherValue)
 
 // never ever do this, regardless how you format it. It's hard to read.
