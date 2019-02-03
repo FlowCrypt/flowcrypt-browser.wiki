@@ -104,3 +104,25 @@ buildContentScript(([] as string[]).concat(
 By (our) convention, the last js/ts file tends to be the entry point and everything else tend to be libraries / dependencies. So there you have it, quite hidden, `extension/js/content_scripts/webmail/webmail.ts` is your entrypoint for webmail related content scripts (stuff that runs on `mail.google.com` and such). 
 
 _Note: now that I'm reviewing it, it seems to include files into the bundle alphabetically from each folder. That works since the entrypoint is `webmail.ts`, and the letter `w` is almost at the end of the alphabet.. this could be improved. Because this code doesn't change much, for now I'm leaving it as is._
+
+## Where to put general code
+
+Shared code that you expect to reuse across the project would go somewhere on the `extension/js/common` folder, as a method of an appropriate class, or a new class.
+
+_Note: I'm open to have one big class per file in the future. For now you may find several semi-related classes in one file._
+
+## Development workflow
+
+Assuming you use vscode, here's what I do: I code until I'm bored and then I hit F5. F5 in my vscode is mapped to `build` task which is mapped to `npm run-script build`. I have a browser open on second monitor and I hit F5 there too and a see the new thing.
+
+Some people prefer to use a live reload mechanism after each change. You can check something like that into the repo if it's non intrusive, eg as a new npm script.
+
+## Project dependencies
+
+You can mostly ignore dependencies listed in `package.json` - they are for development only. Actual extension dependencies are checked into the repo in `extension/lib`.
+
+There you'll find, among others:
+ - bootstrap - not used much, mostly used in `extension/chrome/settings/index.htm`
+ - featherlight - used as a lightbox to render pages in settings
+ - fine-uploader - user file uploads (compose box)
+
