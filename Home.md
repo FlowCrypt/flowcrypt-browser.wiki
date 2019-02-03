@@ -1,10 +1,11 @@
-**Developers**
+## Developers
 
 [[FlowCrypt TypeScript Style Guide]]
 
 [[FlowCrypt Project Structure and Overview]]
 
-**Users**
+
+## Users
 
 [[FlowCrypt Browser extension: List of known limitations]]
 
@@ -12,7 +13,8 @@
 
 [[FlowCrypt Browser extension: Troubleshooting]]
 
-**My own internal notes**
+
+## My own internal notes**
 
 [[development - testing]]
 
