@@ -119,6 +119,14 @@ Assuming you use vscode, here's what I do: I code until I'm bored and then I hit
 
 Some people prefer to use a live reload mechanism after each change. You can check something like that into the repo if it's non intrusive, eg as a new npm script.
 
+## Difference between builds
+
+When you build the project, in `build/` you will find `firefox-consumer`, `chrome-consumer` and `chrome-enterprise` folders.
+
+Consumer and enterprise versions share the same code, but have slightly different manifests, and certain features may be enabled or disabled in a specific build type with a flag.
+
+Generally speaking, unless you are working on an enterprise-specific feature, you should be using `consumer` versions for debugging and development. Once you commit and push the changes, our CI tests will test your changes on both types of builds.
+
 ## Project dependencies
 
 You can mostly ignore dependencies listed in `package.json` - they are for development only. Actual extension dependencies are checked into the repo in `extension/lib`.
