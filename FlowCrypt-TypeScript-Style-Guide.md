@@ -30,6 +30,7 @@ const obj = { bar: 1, baz: 2 };
 +   console.info(value); // Do not use .hasOwnProperty
 + }
 ```
+Note: `[].map()`, `[].filter()`, `[].find()` and friends are ok, and they are especially encouraged if the result comfortably fits as a one-liner, eg `const emails = contacts.map(contact => contact.email);`
 
 **We use `async` and `await`**. We do not use promises except when necessary. We do not use callbacks except when absolutely necessary. If a legacy 3rd party library works with callbacks, we create a promisified convenience method that we can `await`, such as 
 ```js
