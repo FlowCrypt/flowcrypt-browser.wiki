@@ -136,3 +136,16 @@ There you'll find, among others:
  - featherlight - used as a lightbox to render pages in settings
  - fine-uploader - user file uploads (compose box)
 
+## Development evnironment
+
+The following settings are in my vscode user settings. We may add them to project settings - tbd.
+
+```
+"tslint.configFile": "conf/tslint.yaml",
+"javascript.preferences.importModuleSpecifier": "relative",
+"javascript.preferences.quoteStyle": "single",
+"typescript.preferences.importModuleSpecifier": "relative",
+"typescript.preferences.quoteStyle": "single",
+"editor.formatOnSave": true,
+"editor.formatOnPaste": true,
+```
