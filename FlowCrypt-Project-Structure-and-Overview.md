@@ -152,7 +152,7 @@ The following settings are in my vscode user settings. We may add them to projec
 
 ## Testing
 
-Tests require secrets, and are unfortunately not useful without the secrets. You can still run the some smoke tests with `npm run-script test`, which will test for code style and other basic tests, and then error out after trying to run puppeteer tests because of the secrets file that you're missing.
+Tests require secrets, and are unfortunately not useful without the secrets. You can still run some smoke tests with `npm run-script test`, which will test for code style and other basic tests, and then error out after trying to run puppeteer tests because of the secrets file that you're missing.
 
 Once you join us and sign an NDA, you will be given the test secrets to be able to run tests conveniently.
 
