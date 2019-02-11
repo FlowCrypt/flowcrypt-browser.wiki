@@ -149,3 +149,11 @@ The following settings are in my vscode user settings. We may add them to projec
 "editor.formatOnSave": true,
 "editor.formatOnPaste": true,
 ```
+
+## Testing
+
+Tests require secrets, and are unfortunately not useful without the secrets. You can still run the some smoke tests with `npm run-script test`, which will test for code style and other basic tests, and then error out after trying to run puppeteer tests because of the secrets file that you're missing.
+
+Once you join us and sign an NDA, you will be given the test secrets to be able to run tests conveniently.
+
+All tests take way too long to run locally. Typically, you just want to run one particular test during development. To run that one test, just append `.only` to it. Eg change `ava.test(...` to `ava.test.only(...` for the test you want to run. You can mark several tests this way, just remember to not check these `.only` into git so that our CI still runs all tests for us.
