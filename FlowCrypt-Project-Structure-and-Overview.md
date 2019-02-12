@@ -141,17 +141,7 @@ There you'll find, among others:
 
 ## Development evnironment
 
-The following settings are in my vscode user settings. We may add them to project settings - tbd.
-
-```
-"tslint.configFile": "conf/tslint.yaml",
-"javascript.preferences.importModuleSpecifier": "relative",
-"javascript.preferences.quoteStyle": "single",
-"typescript.preferences.importModuleSpecifier": "relative",
-"typescript.preferences.quoteStyle": "single",
-"editor.formatOnSave": true,
-"editor.formatOnPaste": true,
-```
+When using vscode, make sure to open the project using the `flowcrypt-browser.code-workspace` project file. This way TSLint will tell you when you do things wrong and help you fix it.
 
 ## Testing
 
