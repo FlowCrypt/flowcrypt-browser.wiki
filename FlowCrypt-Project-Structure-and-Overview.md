@@ -6,7 +6,7 @@ Also see [[FlowCrypt TypeScript Style Guide]]
 
 There's no entry point. Or rather, there are 50 entry points, depending what you're looking at.
 
-_Note: no MVC here, though I'm not ideologically opposed. Just not implemented that way now._
+_Note: no MVC or front end framework here, though I'm not ideologically opposed. Just not implemented that way now._
 
 ### Extension pages
 
