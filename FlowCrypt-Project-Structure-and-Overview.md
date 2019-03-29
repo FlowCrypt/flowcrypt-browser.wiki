@@ -10,7 +10,7 @@ _Note: no MVC or front end framework here, though I'm not ideologically opposed.
 
 ### Extension pages
 
-Each page has it's own `.ts` file with the same name. Es an example, examine the html import tags in `extension/chrome/settings/modules/help.htm`. The last tag is the interesting one: 
+Each page has its own `.ts` file with the same name. Es an example, examine the html import tags in `extension/chrome/settings/modules/help.htm`. The last tag is the interesting one: 
 ```htm
 <script src="help.js" type="module"></script>
 ```
