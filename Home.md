@@ -1,9 +1,8 @@
 ## Developers
 
-[[FlowCrypt TypeScript Style Guide]]
-
 [[FlowCrypt Project Structure and Overview]]
 
+[[FlowCrypt TypeScript Style Guide]]
 
 ## Users
 
