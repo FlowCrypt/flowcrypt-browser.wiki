@@ -1,4 +1,4 @@
-The following style guide is current as of January 2019.
+The following style guide is current as of April 2019.
 
 Also see [[FlowCrypt Project Structure and Overview]]
 
@@ -75,7 +75,7 @@ Short object literals (2-3 items) should be kept on a single line.
 
 **Error handling is done with `try / catch` and `async/await`**. We should think very long and very hard before preferring `x.catch(err => ...);` over simply `await x;` (one exception - when we need to fire off a few network requests as the page is loading, and want the page to render before loading is done, such as the `settings.htm` page). 
 
-Inside the `catch` block, you may want to differentiate between different AJAX errors using `if(Api.err.isWhateverType(err))`. Exceptions that we cannot categorize should be reported before showing the error to the user as follows: `Catch.handleErr(err);`.
+Inside the `catch` block, you may want to differentiate between different AJAX errors using `if(Api.err.isWhateverType(err))`. Exceptions that we cannot categorize should be reported before showing the error to the user as follows: `Catch.reportErr(err);`.
 
 We use provided methods to **handle exceptions that happen when handling DOM events**. Example:
 ```diff
