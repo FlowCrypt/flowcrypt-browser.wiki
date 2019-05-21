@@ -115,4 +115,4 @@ All imports should be done **using ES6 `import` statement**, except when not pos
 
 we use `.htm` instead of `.html`
 
-We **enable tscode auto-format** on each save. **We use `tslint`** and make sure it's set up and functioning in our IDE.
+We **enable tscode auto-format** on each save. **We use `TSLint`** extension (the one from Microsoft) and the `PhilHindle.errorlens` extension. For all this to work, open `flowcrypt-browser.code-workspace` as a project (don't just import the folder without opening it through the project file).
