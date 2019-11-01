@@ -103,6 +103,14 @@ To decide which sanitization method to use, follow these steps:
 ```
 - Anytime you are not sure, consult @tomholub. This is crucial to get right.
 
+If our linters and code checks have falsely marked a line of code as XSS vulnerability, you can put a comment next to it to silence the linter. Comments with their meanings are:
+
+| Comment        | Description           |
+|:------------- |:-------------|
+| // xss-direct | You have directly hard coded the value that is inserted into dom, therefore there is no chance of XSS. For example `$('body').append('<iframe src="http://some-url.com" />');` |
+| // xss-sanitized | You have already sanitized the content that you are inserting using Xss sanitizer |
+| // xss-escaped | You have carefully escaped any dynamic content that you are inserting with Xss.escape |
+
 ## Environment and project structure
 
 **Do not modify standard JS constructors** such as `Array`, `Object`, etc unless you are very sure and have discussed this with @tomholub
