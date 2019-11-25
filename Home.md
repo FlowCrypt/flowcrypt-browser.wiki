@@ -4,6 +4,8 @@
 
 [[FlowCrypt TypeScript Style Guide]]
 
+[[Running tests locally]]
+
 ## Users
 
 [[FlowCrypt Browser extension: List of compatibility issues]]
