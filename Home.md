@@ -2,6 +2,8 @@
 
 [[FlowCrypt Project Structure and Overview]]
 
+[[Getting started in VSCode]]
+
 [[FlowCrypt TypeScript Style Guide]]
 
 [[Running tests locally]]
