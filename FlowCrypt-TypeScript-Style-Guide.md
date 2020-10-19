@@ -95,7 +95,7 @@ To decide which sanitization method to use, follow these steps:
 - if the content is not meant to contain HTML (error or response messages from API, usernames, email address, etc):
    - if you are rendering it, use `$('.button').text(content); // safe`
    - if you are passing it along and the result is expected to eventually end up being rendered, escape it using `Xss.escape(content)`
-- If the content is meant to contain HTML and it includes a any amount of untrusted content, render it using one of `Xss.sanitizeRender`, `Xss.sanitizeAppend`, `Xss.sanitizePrepend`, `Xss.sanitizeReplace`.
+- If the content is meant to contain HTML and it includes any amount of untrusted content, render it using one of `Xss.sanitizeRender`, `Xss.sanitizeAppend`, `Xss.sanitizePrepend`, `Xss.sanitizeReplace`.
 - any method that renders one of its arguments and cannot sanitize contents (because it expects internally generated code that would have been stripped away, such as iframes), should be named with `DANGEROUS` or `DANGEROUSLY`.
 ```diff
 - renderSomeContent = (html) => $('body').html(html);
