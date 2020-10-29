@@ -1,4 +1,4 @@
-1) branches must have a name matching pattern ^issue-\d+-
+1) branches must have a name matching pattern `^issue-\d+-`
 2) I recommend to create a Draft PR right after the first commit (github allows you to create a Draft PR instead of a normal PR)
 3) continue working on your branch, which will automatically update the Draft PR. @tomholub or someone else may chip in with some comments. The point is to have a discussion about the direction of the code rather earlier than later, especially for complex issues. For small fixes this doesn't matter much.
 4) when you feel the PR is ready to be merged and tests pass, you mark it as `Ready for review` and you request a review from me
