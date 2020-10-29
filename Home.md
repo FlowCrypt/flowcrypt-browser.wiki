@@ -8,6 +8,8 @@
 
 [[Running tests locally]]
 
+[[Git development workflow]]
+
 ## Users
 
 [[FlowCrypt Browser extension: List of compatibility issues]]
