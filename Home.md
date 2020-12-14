@@ -4,6 +4,8 @@
 
 [[Getting started in VSCode]]
 
+[[Debugging]]
+
 [[FlowCrypt TypeScript Style Guide]]
 
 [[Running tests locally]]
