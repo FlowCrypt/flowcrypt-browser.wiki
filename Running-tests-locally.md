@@ -13,11 +13,11 @@ So instead, for development, you find the test that you're interested in, and sw
 https://github.com/avajs/ava
 https://github.com/puppeteer/puppeteer
 
-In the html code you'll see data-test="action-something" type of tags. These are identifiers for testing, so that tests keep working even if we change markup or ids/classes. Basically all test ids should start with "action", "container" or "input" (convention).
+In the html code you'll see `data-test="action-something"` type of tags. These are identifiers for testing, so that tests keep working even if we change markup or ids/classes. Basically all test ids should start with "action", "container" or "input" (convention).
 
-These are then accessed from test code with a @. Like:
+Tags identified this way are then used from test code with a @. Like:
 ```js
 await composePage.click('@input-body');
 ```
 
-Don't forget your awaits in the tests (everything involving the browser is async). If you find yourself using puppeteer API directly, you are almost certainly doing something that we already have a convenience method for somewhere, probably in ControllableBase, ControllablePage, or BrowserHandle.
+Don't forget your awaits in the tests (everything involving the browser is async). If you find yourself using puppeteer API directly, you are almost certainly doing something that we already have a convenience method for somewhere, probably in `ControllableBase`, `ControllablePage`, or `BrowserHandle`.
