@@ -8,7 +8,7 @@ All tests unless absolutely necessary to do otherwise should go into the mock te
 
 To run test, you press F2 in vscode and choose "npm: test_local_chrome_consumer_mock".
 But that would time out, because locally tests are run serially, one by one.
-So instead, for development, you find the test that you're interested in, and switch "ava.default(" to "ava.default.only(" on that test. Then only that test will run. Just don't commit the "only" into git.
+So instead, for development, you find the test that you're interested in, and switch `ava.default(` to `ava.default.only(` on that test. Then only that test will run. Just don't commit the "only" into git.
 
 https://github.com/avajs/ava
 https://github.com/puppeteer/puppeteer
