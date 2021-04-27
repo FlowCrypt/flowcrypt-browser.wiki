@@ -1,10 +1,20 @@
 You need a `test-secrets.json` file that you may get after signing an NDA which goes in the flowcrypt-browser/test directory.
 
-Excluding linters and other small tests, there are two categories of tests:
+Excluding linters and other small tests, there are three categories of tests:
+ - unit tests
  - tests using mocked Google apis
  - tests using live Google apis, login, and mail.google.com
 
-All tests unless absolutely necessary to do otherwise should go into the mock tests category.
+When a change to a class was made that is very specific, a unit test may be appropriate. When behavior of the extension was changed that involves the UI, then use mock test.
+
+Before you run any tests, add this in your hosts file:
+
+```
+127.0.0.1 fes.google.mock.flowcryptlocal.test
+127.0.0.1 google.mock.flowcryptlocal.test
+127.0.0.1 fes.standardsubdomainfes.test
+127.0.0.1 standardsubdomainfes.test
+```
 
 To run test, you press F2 in vscode and choose "npm: test_local_chrome_consumer_mock".
 But that would time out, because locally tests are run serially, one by one.
