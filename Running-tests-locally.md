@@ -1,9 +1,8 @@
-You need a `test-secrets.json` file that you may get after signing an NDA which goes in the flowcrypt-browser/test directory.
-
 Excluding linters and other small tests, there are three categories of tests:
- - unit tests
+ - node unit tests
+ - browser unit tests
  - tests using mocked Google apis
- - tests using live Google apis, login, and mail.google.com
+ - tests using live Google apis, login, and mail.google.com (You need a `test-secrets.json` file that you may get after signing an NDA which goes in the flowcrypt-browser/test directory)
 
 When a change to a class was made that is very specific, a unit test may be appropriate. When behavior of the extension was changed that involves the UI, then use mock test.
 
@@ -16,10 +15,11 @@ Before you run any tests, add this in your hosts file:
 127.0.0.1 standardsubdomainfes.test
 ```
 
-To run test, you press F2 in vscode and choose "npm: test_local_chrome_consumer_mock".
-But that would time out, because locally tests are run serially, one by one.
-So instead, for development, you find the test that you're interested in, and switch `ava.default(` to `ava.default.only(` on that test. Then only that test will run. Just don't commit the "only" into git.
+Don't try to run all tests at once locally. Instead choose a particular test: find the test that you're interested in, and switch `ava.default(` to `ava.default.only(` on that test. Then only that test will run with the command below. Just don't commit the "only" into git.
 
+To run test, you press F2 in vscode and choose "npm: test_local_chrome_consumer_mock". (or run `npm run-script test_local_chrome_consumer_mock`)
+
+Resources:
 https://github.com/avajs/ava
 https://github.com/puppeteer/puppeteer
 
