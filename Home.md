@@ -8,7 +8,7 @@
 
 [[FlowCrypt TypeScript Style Guide]]
 
-[[Running tests locally]]
+[[Writing and running tests]]
 
 [[Git development workflow]]
 
