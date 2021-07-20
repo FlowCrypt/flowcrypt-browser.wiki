@@ -31,3 +31,7 @@ await composePage.click('@input-body');
 ```
 
 Don't forget your awaits in the tests (everything involving the browser is async). If you find yourself using puppeteer API directly, you are almost certainly doing something that we already have a convenience method for somewhere, probably in `ControllableBase`, `ControllablePage`, or `BrowserHandle`.
+
+## How to write a test for modified behavior by an OrgRule
+
+See steps for one specific example here: https://github.com/FlowCrypt/flowcrypt-browser/issues/3781#issuecomment-883223754
