@@ -13,6 +13,7 @@ Before you run any tests, add this in your hosts file:
 127.0.0.1 google.mock.flowcryptlocal.test
 127.0.0.1 fes.standardsubdomainfes.test
 127.0.0.1 standardsubdomainfes.test
+127.0.0.1 fes.disablefesaccesstoken.test
 ```
 
 Don't try to run all tests at once locally. Instead choose a particular test: find the test that you're interested in, and switch `ava.default(` to `ava.default.only(` on that test. Then only that test will run with the command below. Just don't commit the "only" into git.
