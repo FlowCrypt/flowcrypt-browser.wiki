@@ -1,6 +1,9 @@
 These notes are extracted from an email, so they lack some context. Still, they may be useful to first-time contributors, and should probably be a required reading if you are looking to contribute.
 
-Also see [[FlowCrypt TypeScript Style Guide]]
+Also see:
+ - [[Development workflow]]
+ - [[Writing and running tests]]
+ - [[FlowCrypt TypeScript Style Guide]]
 
 ## Entrypoint, where to start
 
@@ -107,7 +110,7 @@ This is trickier. If you are an experienced extension developer, your intuition 
     },
 ```
 
-The `purify`, `jquery` and `openpgp` are dependencies and `extension/js/content_scripts/webmail_bundle.js` is our bundled code for content scripts (browsers don't yet support ES6 import syntax in content script, so we need to have a mechanism to bundle our beautiful ES6 modules into... `webmail_bundle`. This is done in `tooling/bundle-content-scripts.ts` (a Nodejs script). Custom stuff. You may think that Babel and/or Webpack would be perfect for this, and you may be right. But I wasn't able to set it up without it transpiling our ES6+ code into a pile of garbage. We run exclusively on modern browsers, so we don't need the transpile (other than from TypeScript to modern JavaScript). Result:
+The `purify`, `jquery` and `openpgp` are dependencies and `extension/js/content_scripts/webmail_bundle.js` is our bundled code for content scripts. This is done in `tooling/bundle-content-scripts.ts` (a Nodejs script) - custom bundling solution (which compiles TS to JS and bundles results together, without otherwise transpiling the code - we run only on modern browsers). The bundling mechanism looks like this:
 
 ```js
 buildContentScript(([] as string[]).concat(
@@ -119,19 +122,13 @@ buildContentScript(([] as string[]).concat(
 ), 'webmail_bundle.js');
 ```
 
-By (our) convention, the last js/ts file tends to be the entry point and everything else tend to be libraries / dependencies. So there you have it, quite hidden, `extension/js/content_scripts/webmail/webmail.ts` is your entrypoint for webmail related content scripts (stuff that runs on `mail.google.com` and such). 
+By (our) convention, the last js/ts file tends to be the entry point and everything else tend to be libraries / dependencies. Here, `extension/js/content_scripts/webmail/webmail.ts` is your entrypoint for webmail related content scripts (stuff that runs on `mail.google.com` and such). 
 
-_Note: now that I'm reviewing it, it seems to include files into the bundle alphabetically from each folder. That works since the entrypoint is `webmail.ts`, and the letter `w` is almost at the end of the alphabet.. this could be improved. Because this code doesn't change much, for now I'm leaving it as is._
+_Note: There is a hidden footgun above, the files are included in the bundle alphabetically. That happens to work since the entrypoint is `webmail.ts`, and the letter `w` is almost at the end of the alphabet, so it ends up last. We don't change this code very often, so it's what it is for now, but it should be fixed._
 
 ## Where to put general code
 
 Shared code that you expect to reuse across the project would go somewhere on the `extension/js/common` folder, as a method of an appropriate class, or a new class.
-
-_Note: I'm open to have one big class per file in the future. For now you may find several semi-related classes in one file._
-
-## Development workflow
-
-See [[Development workflow]]
 
 ## Difference between builds
 
@@ -149,8 +146,5 @@ There you'll find, among others:
  - bootstrap - not used much, mostly used in `extension/chrome/settings/index.htm`
  - featherlight - used as a lightbox to render pages in settings
  - fine-uploader - user file uploads (compose box)
-
-## Testing
-
-See [[Writing and running tests]]
+ 
 
