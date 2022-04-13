@@ -10,7 +10,7 @@
 
 [[Writing and running tests]]
 
-[[Git development workflow]]
+[[Development workflow]]
 
 ## Users
 
