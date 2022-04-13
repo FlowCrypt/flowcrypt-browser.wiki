@@ -1,4 +1,4 @@
-Excluding linters and other small tests, there are three categories of tests:
+Excluding linters and other small tests, there are 4 categories of tests:
  - node unit tests
  - browser unit tests
  - tests using mocked Google apis
