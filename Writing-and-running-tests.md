@@ -4,7 +4,7 @@ Excluding linters and other small tests, there are 4 categories of tests:
  - complex UI tests using mocked Google apis
  - complex UI tests using live Google apis, login, and mail.google.com (You need a `test-secrets.json` file that you may get after signing an NDA which goes in the flowcrypt-browser/test directory)
 
-When a change to a class was made that is very specific, a unit test may be appropriate. When behavior of the extension was changed that involves the UI, then use mock test.
+When a change to a class was made that is very specific, a unit test may be appropriate. When behavior of the extension was changed that involves the UI, then use mock UI test.
 
 Before you run any tests, add this in your hosts file:
 
