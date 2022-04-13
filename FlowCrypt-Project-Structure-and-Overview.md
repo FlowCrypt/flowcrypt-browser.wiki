@@ -131,15 +131,7 @@ _Note: I'm open to have one big class per file in the future. For now you may fi
 
 ## Development workflow
 
-What I do: I code until I'm bored and then I hit F5. F5 in my vscode is mapped to `build` task which is mapped to `npm run-script build`. I have a browser open on second monitor to work with the results. Assuming you have used the "load unpacked" button in chrome:
- - to see a new version of an extension page, just hit F5 like you would on a web site. You do not need to reload the extension, just the page.
- - same thing for iframes embedded in Gmail. These are also extension pages, but instead of hitting F5 and reloading the whole tab, you can right click the iframe and choose "reload frame". No need to reload extension.
- - If you need to see changes in content scripts or background page, you need to reload the extension using the "reload" button on chrome://extensions
-
-Some people prefer to use a live reload mechanism after each change. You can check something like that into the repo if it's non intrusive, eg as a new npm script.
-
-When using vscode, **make sure to open the project using the `flowcrypt-browser.code-workspace` project file**. This way TSLint will tell you when you do things wrong and help you fix it.
-
+See [[Development workflow]]
 
 ## Difference between builds
 
