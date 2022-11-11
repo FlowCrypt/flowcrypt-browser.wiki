@@ -8,16 +8,6 @@ Excluding linters and other small tests, there are 4 categories of tests:
 
 When a change to a class was made that is very specific, a unit test may be appropriate. When behavior of the extension was changed that involves the UI, then use mock UI test.
 
-Before you run any tests, add this in your hosts file:
-
-```
-127.0.0.1 fes.google.mock.flowcryptlocal.test
-127.0.0.1 google.mock.flowcryptlocal.test
-127.0.0.1 fes.standardsubdomainfes.test
-127.0.0.1 standardsubdomainfes.test
-127.0.0.1 fes.disablefesaccesstoken.test
-```
-
 Don't try to run all tests at once locally - it would take too long and time out. Instead choose a particular test: find the test that you're interested in, and switch `ava.default(` to `ava.default.only(` on that test. Then only that test will run with the command below. Just don't commit the "only" into git.
 
 To run test, you press F2 in vscode and choose "npm: test_local_chrome_consumer_mock". (or run `npm run-script test_local_chrome_consumer_mock`)
