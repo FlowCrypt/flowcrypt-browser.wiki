@@ -1,6 +1,7 @@
 ```shell
 cd ~/git/flowcrypt-deploy && ./fc ssh-deploy-server
 screen -r
+ssh-add -t 86400 ~/private/flowcrypt/ssh/flowcrypt-ssh.key
 ./fc pull
 cd ../flowcrypt-browser
 nano package.json
