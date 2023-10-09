@@ -15,4 +15,5 @@ cd ../flowcrypt-web && git push && cd ../flowcrypt-deploy
 ./fc ansible leader
 CTRL+A D
 ./fc download de-deploy /home/deploy/git/flowcrypt-browser/release/chrome-consumer/flowcrypt-chrome-consumer-8-5-1.zip
+# the zipped release is in local machine flowcrypt-deploy/tmp - unzip it and upload it to web store
 ```
