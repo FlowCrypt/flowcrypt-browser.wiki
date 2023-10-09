@@ -13,4 +13,6 @@ npm run-script release-step-2
 git commit -a -m "version release " && git push
 cd ../flowcrypt-web && git push && cd ../flowcrypt-deploy
 ./fc ansible leader
+CTRL+A D
+./fc download de-deploy /home/deploy/git/flowcrypt-browser/release/chrome-consumer/flowcrypt-chrome-consumer-8-5-1.zip
 ```
