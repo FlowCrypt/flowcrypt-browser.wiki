@@ -21,6 +21,8 @@
 
 ## My own internal notes**
 
+[[releasing]]
+
 [[development - testing]]
 
 [[branching]]
